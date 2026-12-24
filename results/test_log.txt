@@ -1,0 +1,11 @@
+test_data (test_project.TestProject.test_data) ... ok
+test_derivatives_and_spectrum (test_project.TestProject.test_derivatives_and_spectrum) ... ok
+test_known_solution (test_project.TestProject.test_known_solution) ... ok
+test_solution_and_repeat (test_project.TestProject.test_solution_and_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.112s
+
+OK
+gradient relative error 6.323028831650256e-10
+Hessian directional relative error 2.1931729963146645e-10
